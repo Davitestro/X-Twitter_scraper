@@ -3,3 +3,4 @@ debug/
 .env
 .venv/
 *.pyc
+output/

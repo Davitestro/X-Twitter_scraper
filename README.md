@@ -1,4 +1,4 @@
-# Twitter/X Scraper — Official + Unofficial
+# Twitter/X Scraper
 
 ⚠️ **Before doing anything else: rotate every credential you pasted in chat.**
 - Change the Gmail password.
@@ -19,12 +19,18 @@ cp .env.example .env
 
 ## Usage
 
-Uses Playwright to log in with your account and read the rendered page
+Uses Playwright to log in with your Keyword and read the rendered page
 directly, so it can grab actual reply text regardless of API tier or
 tweet age.
 
 ```bash
-python main.py https://x.com/someuser/status/1234567890123456789 --replies 10
+python3 main.py --search "Global warming" --max-tweets 5 --replies 10
+```
+
+you can also give file with Keywords.. and it will search for every line
+
+```bash
+python3 main.py --keyword-file example.txt --max-tweets 5 --replies 10
 ```
 
 Returns the same fields as above, plus a list of `first_replies` with

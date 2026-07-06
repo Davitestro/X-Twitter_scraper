@@ -34,3 +34,13 @@ CHROME_PATHS = {
         r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"
     ]
 }
+
+SEARCH_SCROLL_AMOUNT = 800
+SEARCH_SCROLL_DELAY = 1500
+DEFAULT_MAX_TWEETS = 10
+DEFAULT_REPLIES = 5
+
+
+OUTPUT_DIR = Path("output")
+DATA_DIR = Path("data")
+

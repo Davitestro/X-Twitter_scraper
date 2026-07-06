@@ -40,3 +40,25 @@ class ScrapeResult:
     error: Optional[str] = None
     url: str = ""
     scraped_at: Optional[str] = None
+
+
+@dataclass
+class SearchResult:
+    """Represents a search result."""
+    keyword: str
+    scraped_at: str
+    total_tweets_found: int
+    tweets_collected: int
+    tweet_data: List[dict]  # List of tweet data with replies
+
+
+@dataclass
+class ReplyThread:
+    """Represents a reply with its context."""
+    reply_text: str
+    reply_author: str
+    reply_timestamp: Optional[str]
+    reply_likes: str
+    reply_url: Optional[str]
+    parent_author: Optional[str]  # Who this reply is responding to
+    level: int  # 0 = main tweet, 1 = direct reply, 2 = reply to reply
